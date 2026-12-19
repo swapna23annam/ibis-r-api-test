@@ -1,0 +1,9 @@
+# Copy this file to .Renviron (same folder) and fill in real values.
+# .Renviron is git-ignored. Never commit real server names or passwords.
+
+# Which block of config.yml to use: default | test | production
+R_CONFIG_ACTIVE=default
+
+# SQL Server
+DB_SERVER=your-sql-server-name
+DB_NAME=IBIS
